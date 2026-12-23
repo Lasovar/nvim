@@ -13,5 +13,7 @@ vim.opt.rtp:prepend(lazypath)
 
 require("lazy").setup({
     spec = "lasovar.lazy",
+    dev = { path = "~/wkspaces", fallback = true },
     change_detection = { notify = false }
 })
+
